@@ -1,4 +1,6 @@
 
-function renderTable() {
-    
+function init() {
+    renderTable();
 }
+
+

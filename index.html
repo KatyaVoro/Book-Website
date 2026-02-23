@@ -4,23 +4,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Apple TV</title>
+    <title>Management</title>
+    <script src="https://kit.fontawesome.com/04799a5605.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="styles.css">
-</head>
-
-<body>
-    <script src="controller.js" defer></script>
     <script src="model.js" defer></script>
     <script src="view.js" defer></script>
+    <script src="controller.js" defer></script>
+</head>
 
-    <h1> Bookshop ERP </h1>
+<body onload="init()">
+
+    <header class="header">
+        <h1>Book Management Web</h1>
+    </header>
+
+    <div class="main-container">
+        <div class="table" id="table"></div>
+        <div class="side-box">
+        </div>
+    </div>
+
+    <!-- <h1> Bookshop ERP </h1>
     <div class="main-layout">
         <div class="card">
             <h2>Harry Potter</h2>
             <img src = "9780545010221.jpg" alt="Book Cover of Harry Potter and Deathly Hallows" />
             <p>Harry Potter and the Deathly Hallows is the seventh and final novel in J.K. Rowling's series, focusing on Harry's quest to destroy Voldemort's remaining Horcruxes. The book is characterized by its dark, emotional, and high-stakes atmosphere, as Harry leaves the safety of Hogwarts to face his destiny.</p>
         </div>
-    </div>
+    </div> -->
 
 </body>
 

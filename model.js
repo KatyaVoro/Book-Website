@@ -1,5 +1,9 @@
+const express = require('express')
+const app = express()
+const port = 3000
 
-Gdata = [
+
+let Gdata = [
 
     {
         id: "28",
@@ -32,3 +36,19 @@ Gdata = [
     }
 
 ]
+
+app.use(express.json());
+
+//CRUD
+
+app.get('/', (req, res) => {res.send('Hello World!')})
+
+app.get('/book',
+    (req.res) => {
+        res.send(data)
+    }
+)
+
+app.listen(port, () => {
+    console.log(`Example app listening on port ${port}`)
+})
